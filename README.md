@@ -146,12 +146,12 @@
 </a>
 
 <!-- Replace with your LinkedIn profile -->
-<a href="https://linkedin.com/in/your-linkedin">
+<a href="[https://linkedin.com/in/your-linkedin](https://www.linkedin.com/in/santhosh-ek-a0b10b37b?utm_source=share_via&utm_content=profile&utm_medium=member_android)">
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <!-- Replace with your email -->
-<a href="mailto:your-email@example.com">
+<a href="mailto:@example.santhosh.ek2007@gmail.com">
 <img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"/>
 </a>
 
