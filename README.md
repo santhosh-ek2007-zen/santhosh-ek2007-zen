@@ -1,4 +1,4 @@
-# `SANThOSH_EK.exe` ⚡
+# `SANTHOSH_EK.exe` ⚡
 
 <div align="center">
 
@@ -123,9 +123,13 @@ A C++ project exploring blockchain fundamentals and object-oriented programming 
 
 <div align="center">
 
-### CONTRIBUTION GRAPH
+### ⚡ CONTRIBUTION GRAPH
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=santhosh-ek2007-zen&bg_color=0d1117&color=00f7ff&line=ff00e5&point=ffffff&area=true&area_color=00f7ff&hide_border=true" alt="GitHub contribution activity graph" />
+<img
+  src="https://raw.githubusercontent.com/santhosh-ek2007-zen/santhosh-ek2007-zen/output/contributions.svg"
+  width="100%"
+  alt="GitHub Contribution Graph"
+/>
 
 ### GITHUB STATISTICS
 
