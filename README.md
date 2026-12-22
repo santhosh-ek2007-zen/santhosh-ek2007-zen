@@ -1,420 +1,171 @@
+# `SANThOSH_EK.exe` ⚡
+
 <div align="center">
 
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hi, I'm Santhosh EK
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=700&lines=Hello%2C+World!+I'm+Santhosh+EK;CSE+Undergraduate+%40+IIITDM;Backend+Developer+%7C+AI%2FML+Enthusiast;Building.+Learning.+Experimenting." alt="Typing SVG" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&random=false&width=900&lines=Backend+Developer;Django+REST+Framework;Artificial+Intelligence;Machine+Learning;Blockchain+Developer;Open+Source+Learner;Future+Software+Engineer" />
+<br/>
 
-<br>
+**COMPUTER SCIENCE & ENGINEERING · BACKEND · AI/ML**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&customColorList=6,12,20,24&text=Welcome%20to%20My%20GitHub&fontColor=00F7FF&fontSize=55&animation=fadeIn&fontAlignY=40"/>
+*Building intelligent systems. Solving meaningful problems. Exploring what's possible with technology.*
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=00F7FF)](https://github.com/santhosh-ek2007-zen)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F7FF)](https://www.linkedin.com/in/santhosh-ek-a0b10b37b)
+[![Email](https://img.shields.io/badge/Email-Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=FF00E5)](mailto:santhosh.ek2007@gmail.com)
 
 </div>
 
 ---
 
-# 🌌 About Me
-
-<img align="right" width="380" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
+## `01 // ABOUT_ME`
 
 ```python
-class SanthoshEK:
-
+class Santhosh:
     def __init__(self):
-
-        self.role = "Backend Developer"
-
-        self.location = "India 🇮🇳"
-
-        self.current_learning = [
-            "Django REST Framework",
-            "FastAPI",
-            "AI & Machine Learning",
-            "Blockchain Development",
-            "System Design"
-        ]
-
-        self.languages = [
-            "Python",
-            "C++",
-            "SQL",
-            "HTML",
-            "CSS"
-        ]
-
+        self.education = "IIITDM Kancheepuram"
+        self.degree = "Computer Science and Engineering"
         self.interests = [
             "Backend Engineering",
             "Artificial Intelligence",
             "Machine Learning",
-            "Blockchain",
-            "Open Source"
+            "Problem Solving"
         ]
 
-        self.goal = "Become a World-Class Software Engineer"
-
-print("Welcome to my GitHub!")
+    def current_mission(self):
+        return "Learn, build, experiment, and improve."
 ```
 
----
+I'm a Computer Science and Engineering undergraduate at **IIITDM Kancheepuram**, interested in backend engineering, machine learning, and building practical software.
 
-## 🚀 What I'm Doing
-
-🌱 Learning **Django REST Framework**
-
-⚡ Building scalable Backend Applications
-
-🧠 Practicing Data Structures & Algorithms
-
-🤖 Exploring Artificial Intelligence & Machine Learning
-
-⛓️ Learning Blockchain Development
-
-📚 Reading System Design
-
-🚀 Looking for Backend Internship Opportunities
-
-☕ Fun Fact: I enjoy turning ideas into real-world software.
+I enjoy understanding how things work, solving problems, and learning through hands-on projects.
 
 ---
 
-# 🌠 Tech Universe
+## `02 // TECH_STACK`
 
 <div align="center">
 
-## 💻 Languages
+### LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css"/>
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00F7FF)
+![C++](https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00F7FF)
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=00F7FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 
----
+### BACKEND DEVELOPMENT
 
-## ⚙ Backend Development
+![Django](https://img.shields.io/badge/Django-0D1117?style=for-the-badge&logo=django&logoColor=00FF9C)
+![DRF](https://img.shields.io/badge/DRF-0D1117?style=for-the-badge&logo=django&logoColor=00FF9C)
+![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=00FF9C)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=00F7FF)
 
-<img src="https://skillicons.dev/icons?i=django,fastapi,nodejs"/>
+### DATA & MACHINE LEARNING
 
----
+![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=00F7FF)
+![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=FF00E5)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=F7DF1E)
+![PyTorch](https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=FF5733)
 
-## 🗄 Database
+### DEVELOPMENT TOOLS
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite"/>
-
----
-
-## 🤖 Artificial Intelligence
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
-
----
-
-## 📊 Data Science
-
-<img src="https://skillicons.dev/icons?i=python"/>
-
----
-
-## ⛓ Blockchain
-
-<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Web3-121D33?style=for-the-badge&logo=web3.js&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white"/>
-
----
-
-## ☁ DevOps & Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman"/>
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=FF5733)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=F7DF1E)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=00F7FF)
+![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=00F7FF)
+![Postman](https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=FF8C42)
 
 </div>
 
 ---
 
-# 🌍 Connect With Me
+## `03 // FEATURED_PROJECTS`
+
+<details open>
+<summary><b>01 — KuralAgri</b> 🌱</summary>
+
+**Agriculture-focused technology platform**
+
+An agriculture-focused platform exploring technology-driven solutions for agricultural workflows.
+
+[→ Explore Repository](https://github.com/santhosh-ek2007-zen/KuralAgri-v2-)
+
+</details>
+
+<details open>
+<summary><b>02 — DependencyX</b> ⚡</summary>
+
+**Cross-team Dependency Intelligence**
+
+Exploring dependency intelligence and cross-team dependency management for software projects.
+
+[→ Explore Repository](https://github.com/santhosh-ek2007-zen/DependencyX)
+
+</details>
+
+<details>
+<summary><b>03 — Blockchain</b> ⛓️</summary>
+
+**Object-Oriented C++ Project**
+
+A C++ project exploring blockchain fundamentals and object-oriented programming concepts.
+
+[→ Explore Repository](https://github.com/santhosh-ek2007-zen/Blockchain)
+
+</details>
+
+---
+
+## `04 // GITHUB_ACTIVITY`
 
 <div align="center">
 
-<a href="mailto:santhosh.ek2007@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+### CONTRIBUTION GRAPH
 
-<a href="https://www.linkedin.com/in/santhosh-ek-a0b10b37b">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=santhosh-ek2007-zen&bg_color=0d1117&color=00f7ff&line=ff00e5&point=ffffff&area=true&area_color=00f7ff&hide_border=true" alt="GitHub contribution activity graph" />
 
-<a href="https://github.com/santhosh-ek2007-zen">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
+### GITHUB STATISTICS
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=santhosh-ek2007-zen&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00f7ff&text_color=c9d1d9&icon_color=ff00e5&ring_color=00f7ff" alt="GitHub statistics" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh-ek2007-zen&layout=compact&hide_border=true&bg_color=0d1117&title_color=00f7ff&text_color=c9d1d9" alt="Most used programming languages" />
 
 </div>
 
 ---
 
-<div align="center">
+## `05 // CURRENTLY_EXPLORING`
 
-![](https://komarev.com/ghpvc/?username=santhosh-ek2007-zen&style=for-the-badge&color=blueviolet)
-
-</div>
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=santhosh-ek2007-zen&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh-ek2007-zen&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
+- Backend development and REST API design
+- Data structures and algorithms
+- Machine learning and data science
+- Software architecture and system design
 
 ---
 
-# 🔥 GitHub Streak
+## `06 // ESTABLISH_CONNECTION`
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=santhosh-ek2007-zen&theme=tokyonight&hide_border=true"/>
+**Have an interesting idea? Let's build something.**
 
-</div>
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F7FF)](https://www.linkedin.com/in/santhosh-ek-a0b10b37b)
+[![GitHub](https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/santhosh-ek2007-zen)
+[![Email](https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=FF00E5)](mailto:santhosh.ek2007@gmail.com)
 
----
-
-# 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=santhosh-ek2007-zen&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-# 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=santhosh-ek2007-zen&theme=tokyonight&no-frame=true&column=4&margin-w=15&margin-h=15"/>
-
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/santhosh-ek2007-zen/santhosh-ek2007-zen/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
-> ⚠️ This requires a GitHub Action that we'll configure later.
-
----
-
-# 🌌 3D Contribution Calendar
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/santhosh-ek2007-zen/santhosh-ek2007-zen/main/profile-3d-contrib/profile-night-rainbow.svg"/>
-
-</div>
-
-> ⚠️ This also requires a GitHub Action.
-
----
-
-# 💡 Developer Philosophy
-
-<div align="center">
-
-> **"First make it work. Then make it right. Then make it fast."**
-
-</div>
-
----
-
-# ⚡ Coding Principles
+<br/>
 
 ```text
-✔ Write Clean Code
-
-✔ Keep Learning Every Day
-
-✔ Build Real Projects
-
-✔ Solve Problems
-
-✔ Read Documentation
-
-✔ Contribute to Open Source
-
-✔ Never Stop Improving
+> SYSTEM STATUS: ONLINE
+> MODE: LEARNING_AND_BUILDING
+> NEXT OBJECTIVE: BUILD SOMETHING MEANINGFUL
 ```
 
----
+**Thanks for visiting my profile!**
 
-# 🧠 Currently Learning
-
-| Domain | Progress |
-|---------|----------|
-| 🐍 Python | ████████████░░ 90% |
-| 🌐 Django | ███████████░░░ 85% |
-| 🚀 Django REST Framework | ███████░░░░░░ 60% |
-| ⚡ FastAPI | █████░░░░░░░░ 40% |
-| 📊 Data Structures | ████████░░░░░ 70% |
-| 🤖 Machine Learning | ████░░░░░░░░░ 30% |
-| ⛓️ Blockchain | ███░░░░░░░░░░ 25% |
-| ☁️ AWS | ██░░░░░░░░░░░ 20% |
-
----
-
-# 🚀 Career Goals
-
-🎯 Become a Backend Software Engineer
-
-🎯 Build scalable APIs
-
-🎯 Master AI & Machine Learning
-
-🎯 Develop Blockchain Applications
-
-🎯 Contribute to Open Source
-
-🎯 Crack a Top Internship
-
-🎯 Become a Strong Problem Solver
-
-🎯 Keep Building Every Day
----
-
-# 🚀 Featured Projects
-
-<div align="center">
-
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| 🎓 **Student Management System** | Complete CRUD application with authentication, class-based views, and Django ORM. | Django • SQLite • HTML • CSS |
-| 🌐 **REST API (In Progress)** | Building scalable RESTful APIs with authentication and permissions. | Django REST Framework |
-| ⚡ **FastAPI Backend (Planned)** | High-performance backend APIs using FastAPI and async programming. | FastAPI • PostgreSQL |
-| 🤖 **AI/ML Project (Upcoming)** | Practical machine learning project applying data preprocessing and model training. | Python • Scikit-learn |
-| ⛓ **Blockchain DApp (Upcoming)** | Smart contract–based decentralized application for learning Web3 development. | Solidity • Ethereum |
-
-</div>
-
----
-
-# 🧩 Open Source Journey
-
-- 🌱 Learning through real-world projects
-- 📖 Reading official documentation
-- 🛠 Improving existing applications
-- 🚀 Preparing for open-source contributions
-- 🤝 Looking forward to collaborating with the community
-
----
-
-# 📅 Learning Roadmap
-
-## ✅ Backend Development
-
-- ✅ Python
-- ✅ Django
-- 🔄 Django REST Framework
-- 🔄 FastAPI
-- 🔄 Authentication & JWT
-- 🔄 PostgreSQL
-- 🔄 Redis
-- 🔄 Docker
-- 🔄 CI/CD
-- 🔄 AWS
-
----
-
-## 🤖 Artificial Intelligence & Machine Learning
-
-- 🔄 NumPy
-- 🔄 Pandas
-- 🔄 Matplotlib
-- 🔄 Scikit-learn
-- 🔄 TensorFlow
-- 🔄 PyTorch
-- 🔄 Computer Vision
-- 🔄 Natural Language Processing (NLP)
-
----
-
-## ⛓ Blockchain Development
-
-- 🔄 Solidity
-- 🔄 Ethereum
-- 🔄 Smart Contracts
-- 🔄 Web3.py
-- 🔄 Hardhat
-- 🔄 Foundry
-
----
-
-# 🎯 2026 Goals
-
-- ✅ Master Django
-- 🔄 Master Django REST Framework
-- 🔄 Learn FastAPI
-- 🔄 Build 10+ Real Projects
-- 🔄 Reach 500+ DSA Problems
-- 🔄 Contribute to Open Source
-- 🔄 Build AI-Powered Applications
-- 🔄 Build Blockchain Projects
-- 🔄 Secure a Software Engineering Internship
-
----
-
-# 📚 Favorite Quote
-
-<div align="center">
-
-> **"The expert in anything was once a beginner."** — Helen Hayes
-
-</div>
-
----
-
-# 🌐 Connect With Me
-
-<div align="center">
-
-<a href="mailto:santhosh.ek2007@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/santhosh-ek-a0b10b37b">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/santhosh-ek2007-zen">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-## 👀 Profile Visitors
-
-<img src="https://komarev.com/ghpvc/?username=santhosh-ek2007-zen&style=for-the-badge&color=blueviolet"/>
-
-</div>
-
----
-
-<div align="center">
-
-# ⭐ Thanks for Visiting!
-
-### 💻 Backend Developer
-### 🤖 AI & Machine Learning Enthusiast
-### ⛓ Blockchain Explorer
-### 🚀 Always Learning. Always Building.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=180&color=gradient&customColorList=6,12,20,24"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FF7,100:FF00E5&height=100&section=footer" width="100%" alt="Neon gradient footer" />
 
 </div>
